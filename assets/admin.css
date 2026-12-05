@@ -1,0 +1,37 @@
+/* KO Divi Revisions Limiter: OA administrator screen. */
+.ko-revisions { max-width: 1080px; }
+.ko-revisions-shell { --ko-ink: #172f36; --ko-muted: #54666c; --ko-line: #dedede; --ko-soft: #f5f5f5; --ko-accent: #126d72; margin-top: 22px; padding: clamp(20px, 3vw, 36px); color: var(--ko-ink); background: #fff; border: 1px solid var(--ko-line); border-radius: 16px; font-size: 14px; line-height: 1.6; }
+.ko-revisions-shell * { box-sizing: border-box; }
+.ko-revisions-shell p { font-size: 14px; color: var(--ko-muted); }
+.ko-revisions-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; margin-bottom: 28px; }
+.ko-revisions-header .ko-revisions-brand { margin: 0 0 8px; color: var(--ko-accent); font-size: 12px; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
+.ko-revisions-header h2 { margin: 0; color: var(--ko-ink); font-size: clamp(24px, 3vw, 32px); font-weight: 650; line-height: 1.25; letter-spacing: -.6px; }
+.ko-revisions-header p { margin-bottom: 0; }
+.ko-revisions-badge { flex-shrink: 0; padding: 6px 12px; color: var(--ko-accent); background: var(--ko-soft); border: 1px solid var(--ko-line); border-radius: 30px; font-size: 12px; font-weight: 600; }
+.ko-revisions-card { margin: 18px 0; padding: 24px; border: 1px solid var(--ko-line); border-radius: 10px; }
+.ko-revisions-card h3 { margin: 0 0 6px; color: var(--ko-ink); font-size: 18px; line-height: 1.4; }
+.ko-revisions-card > p { margin-top: 0; }
+.ko-revisions-card > label { display: block; margin: 20px 0 8px; font-weight: 600; }
+.ko-revisions-shell input[type=number] { width: 116px; min-height: 42px; padding: 8px 10px; color: var(--ko-ink); border: 1px solid #aebfc2; border-radius: 6px; box-shadow: none; font-size: 15px; }
+.ko-revisions-shell input::placeholder { color: #67797e; opacity: 1; }
+.ko-revisions-shell .description { margin: 9px 0 0; font-size: 13px; }
+.ko-revisions-types { margin-top: 20px; }
+.ko-revisions-type { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 14px 0; border-top: 1px solid var(--ko-line); }
+.ko-revisions-type label { font-weight: 600; }
+.ko-revisions-type label span { display: block; margin-top: 2px; color: var(--ko-muted); font-size: 12px; font-weight: 400; overflow-wrap: anywhere; }
+.ko-revisions-type input { flex-shrink: 0; }
+.ko-revisions-note { margin-top: 22px; padding: 18px 22px; background: var(--ko-soft); border-left: 3px solid #737373; border-radius: 4px; }
+.ko-revisions-note p { margin: 7px 0 0; font-size: 13px; }
+.ko-revisions-shell .button { min-height: 42px; padding: 5px 20px; color: #fff; background: #3858e9; border: 1px solid #3858e9; border-radius: 6px; font-weight: 600; }
+.ko-revisions-shell .button:hover { color: #fff; background: #2142c7; border-color: #2142c7; }
+.ko-revisions-shell .button:disabled { color: #646b80 !important; background: #e0e5f4 !important; border-color: #c5cee7 !important; cursor: default; }
+.ko-revisions-shell input:focus-visible, .ko-revisions-shell .button:focus-visible { outline: 3px solid #297ac2; outline-offset: 3px; box-shadow: none; }
+.ko-revisions-footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--ko-line); color: var(--ko-muted); font-size: 11px; }
+.ko-revisions-cleanup [hidden] { display: none !important; }
+.ko-revisions-cleanup .button { min-height: 40px; padding: 5px 16px; border-radius: 6px; }
+.ko-revisions-cleanup-start { padding-top: 16px; }
+.ko-revisions-cleanup-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+#ko-revisions-cleanup-preview { margin-top: 16px; padding: 16px 20px; border: 1px solid var(--ko-line); border-radius: 8px; background: var(--ko-soft); }
+#ko-revisions-cleanup-summary { color: var(--ko-ink); font-weight: 600; }
+@media (max-width: 600px) { .ko-revisions-header { flex-direction: column; gap: 14px; } .ko-revisions-card { padding: 18px; } .ko-revisions-footer { flex-direction: column; } }
+/* END KO Divi Revisions Limiter: OA administrator screen. */
